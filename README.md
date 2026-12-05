@@ -60,14 +60,17 @@ Do not click *Move to Bin*.
 <img src="images/install/not-opened.png" alt="The window of macOS: “PerVolume” Not Opened — Apple could not verify “PerVolume” is free of malware that may harm your Mac or compromise your privacy" width="300">
 
 **4. Allow PerVolume in System Settings.** Open **System Settings → Privacy & Security** and
-scroll all the way down to the **Security** section. There macOS says that “PerVolume” was
-blocked from use because it is not from an identified developer. Click **Open Anyway** next to
-it and confirm with your password; if macOS asks once more, click **Open Anyway** again.
+scroll all the way down to the **Security** section. There it says: “PerVolume” was blocked to
+protect your Mac. Click **Open Anyway** next to it and confirm with your password if macOS
+asks for it.
 
-<img src="images/install/privacy-security.png" alt="System Settings, the Privacy & Security pane" width="480">
+<img src="images/install/security.png" alt="System Settings, the Security section: “PerVolume” was blocked to protect your Mac, with the button Open Anyway" width="760">
 
-**5. Open PerVolume again.** If PerVolume has not opened by itself, double-click it in the
-Applications folder: macOS lets it start now. Its icon appears in the menu bar.
+**5. Confirm.** macOS shows the window *Open “PerVolume”?*. Click **Open Anyway** there. If
+PerVolume has not opened by itself, double-click it in the Applications folder: macOS lets it
+start now. Its icon appears in the menu bar.
+
+<img src="images/install/open-anyway.png" alt="The window of macOS: Open “PerVolume”? with the buttons Move to Bin, Open Anyway and Done" width="360">
 
 **6. Allow the system audio permission.** The first time PerVolume starts, macOS asks:
 “PerVolume” would like access to record your system audio. Click **Allow**. PerVolume needs it
