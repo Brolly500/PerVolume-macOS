@@ -43,27 +43,52 @@ on, or set the balance of each app separately — all from one panel.
 - macOS 14.2 Sonoma or later.
 - Apple Silicon or Intel Mac: the app is made for both.
 
-## Download and install
+## How to install
 
-1. Download `PerVolume-1.0-1.zip` from the [Releases](https://github.com/Brolly500/PerVolume-macOS/releases/latest)
-   page (under **Assets**).
-2. Open the zip and move **PerVolume** to the **Applications** folder.
-3. Open PerVolume once. macOS shows a message and does not open it: PerVolume is not
-   notarized by Apple. Close the message, open **System Settings → Privacy & Security**,
-   scroll down to **Security** and click **Open Anyway**. Confirm with your password. This is
-   needed only once.
-4. Click the PerVolume icon in the menu bar.
+**1. Download.** Open the [Releases](https://github.com/Brolly500/PerVolume-macOS/releases/latest)
+page. Under **Assets**, click `PerVolume-1.0-1.zip`.
 
-## First launch: two permissions
+<img src="images/install/releases.png" alt="The Releases page: under Assets lies PerVolume-1.0-1.zip" width="900">
 
-- macOS asks whether PerVolume may **record system audio**. Click **Allow**. PerVolume needs
-  it to change the loudness of what each app plays. It does not record or keep anything you
-  hear, and it never asks for the microphone.
-- If Apple Music or Spotify is running, macOS asks whether PerVolume may **control** it. This
-  is for Auto-Pause. Click **OK**.
+**2. Move PerVolume to the Applications folder.** Open the downloaded zip and drag **PerVolume**
+into **Applications**.
 
-Without the audio permission the per-app sliders cannot work. PerVolume then shows a hint in
-its panel with a button that opens System Settings.
+**3. Open PerVolume once: macOS refuses.** Double-click PerVolume in the Applications folder.
+macOS says it cannot verify PerVolume, because the app is not notarized by Apple. Click **Done**.
+Do not click *Move to Bin*.
+
+<img src="images/install/not-opened.png" alt="The window of macOS: “PerVolume” Not Opened — Apple could not verify “PerVolume” is free of malware that may harm your Mac or compromise your privacy" width="300">
+
+**4. Allow PerVolume in System Settings.** Open **System Settings → Privacy & Security** and
+scroll all the way down to the **Security** section. There macOS says that “PerVolume” was
+blocked from use because it is not from an identified developer. Click **Open Anyway** next to
+it and confirm with your password; if macOS asks once more, click **Open Anyway** again.
+
+<img src="images/install/privacy-security.png" alt="System Settings, the Privacy & Security pane" width="480">
+
+**5. Open PerVolume again.** If PerVolume has not opened by itself, double-click it in the
+Applications folder: macOS lets it start now. Its icon appears in the menu bar.
+
+**6. Allow the system audio permission.** The first time PerVolume starts, macOS asks:
+“PerVolume” would like access to record your system audio. Click **Allow**. PerVolume needs it
+to change the loudness of what each app plays. It records nothing, and it never asks for the
+microphone.
+
+<img src="images/install/system-audio.png" alt="The window of macOS: “PerVolume” Would Like Access to Record Your System Audio" width="300">
+
+Without this permission the per-app sliders cannot work. PerVolume then shows a hint in its
+panel with a button that opens System Settings.
+
+**7. Allow control of your music player.** If Apple Music or Spotify is running, macOS asks
+whether PerVolume may control it — for Auto-Pause. Click **Allow**. If your music player is not
+running at that moment, the question comes when it starts.
+
+<img src="images/install/automation.png" alt="The window of macOS: “PerVolume” wants access to control “Music”" width="320">
+
+With **Don't Allow** everything else keeps working; only Auto-Pause stays off. The answer can be
+changed later in **System Settings → Privacy & Security → Automation**.
+
+That is all. Click the PerVolume icon in the menu bar to open the panel.
 
 ## Using PerVolume
 
