@@ -1,0 +1,105 @@
+<p align="center">
+  <img src="images/icon.png" alt="PerVolume icon" width="128" height="128">
+</p>
+<h1 align="center">PerVolume</h1>
+<p align="center"><strong>Easy control every app's volume on your Mac.</strong></p>
+
+PerVolume is a menu bar app for macOS that gives every application its own volume, balance
+and mute. Turn a game down without touching your music, silence the browser while a call is
+on, or set the balance of each app separately — all from one panel.
+
+<img src="images/per-app-volume.gif" alt="The volume slider of one application, Discord, goes from 100 % to 10 %" width="328">
+
+## Features
+
+- **Per-app volume, balance and mute.** Every application that plays sound appears in the list
+  with its own slider. Open a row to get its volume and balance sliders and a mute button.
+- **System volume and output device** are in the same panel, so no other window is needed.
+- **Auto-Pause.** Music or Spotify is paused while another app plays audio — a call, a video,
+  a game — and starts again when the other sound is over. You choose the delay and the apps
+  that do not count.
+- **Looks the way you like it.** Accent colour, panel background (the macOS material, dark,
+  light or your own colour) and its opacity.
+- **Stays out of the way.** PerVolume lives in the menu bar, can start at login and updates
+  itself.
+
+## Screenshots
+
+<img src="images/panel.png" alt="The PerVolume panel with one application, Discord, at 54 %" width="328">
+
+<img src="images/settings-appearance.png" alt="Settings, the Appearance tab: preview of the panel, panel background and accent colour" width="860">
+
+<details>
+<summary><strong>More: the General and Auto-Pause tabs of Settings</strong></summary>
+
+<img src="images/settings-general.png" alt="Settings, the General tab" width="860">
+
+<img src="images/settings-autopause.png" alt="Settings, the Auto-Pause tab" width="860">
+
+</details>
+
+## Requirements
+
+- macOS 14.2 Sonoma or later.
+- Apple Silicon or Intel Mac: the app is made for both.
+
+## Download and install
+
+1. Download `PerVolume-1.0-1.zip` from the [Releases](https://github.com/Brolly500/PerVolume-macOS/releases/latest)
+   page (under **Assets**).
+2. Open the zip and move **PerVolume** to the **Applications** folder.
+3. Open PerVolume once. macOS shows a message and does not open it: PerVolume is not
+   notarized by Apple. Close the message, open **System Settings → Privacy & Security**,
+   scroll down to **Security** and click **Open Anyway**. Confirm with your password. This is
+   needed only once.
+4. Click the PerVolume icon in the menu bar.
+
+## First launch: two permissions
+
+- macOS asks whether PerVolume may **record system audio**. Click **Allow**. PerVolume needs
+  it to change the loudness of what each app plays. It does not record or keep anything you
+  hear, and it never asks for the microphone.
+- If Apple Music or Spotify is running, macOS asks whether PerVolume may **control** it. This
+  is for Auto-Pause. Click **OK**.
+
+Without the audio permission the per-app sliders cannot work. PerVolume then shows a hint in
+its panel with a button that opens System Settings.
+
+## Using PerVolume
+
+- **System volume** is the loudness of the whole Mac.
+- **Output** is where the sound goes: the device macOS uses by default, or one you choose.
+- **Applications** lists every app that is playing sound right now. Drag a slider to set the
+  app's volume. Click the row to open **Volume**, **Balance** and the mute button for that app.
+- The gear opens **Settings**. To quit PerVolume, use **Settings → General → Quit PerVolume**.
+
+## Trial and licence
+
+PerVolume is free to try for **3 days** from its first launch. After that it needs a licence:
+a **lifetime licence — you pay once**. The price is shown on the checkout page.
+
+1. When the trial is over, the panel shows **Purchase**. It opens the checkout page in your
+   browser. The payment is handled by [Freemius](https://freemius.com).
+2. You receive the licence key by e-mail.
+3. Paste the key into the field in the panel and click **Activate License**.
+
+PerVolume confirms the licence online when it starts and then from time to time. A licence
+that was confirmed once keeps working while your Mac is offline.
+
+## Updates
+
+PerVolume looks for new versions itself and offers to install them. To check at any moment,
+use **Settings → About → Check for Updates**.
+
+## Uninstall
+
+Quit PerVolume and move it from the Applications folder to the Trash.
+
+## Support
+
+A question or a problem? Write to **iagmurov.ln.alex@gmail.com**.
+
+## Privacy
+
+PerVolume has no analytics and no tracking. What it stores and what it sends is described in
+the [Privacy Policy](privacy-policy.md).

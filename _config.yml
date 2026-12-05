@@ -1,0 +1,8 @@
+title: PerVolume
+description: Easy control every app's volume on your Mac.
+theme: jekyll-theme-cayman
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
