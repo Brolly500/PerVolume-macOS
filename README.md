@@ -46,7 +46,8 @@ on, or set the balance of each app separately — all from one panel.
 ## How to install
 
 **1. Download.** Open the [Releases](https://github.com/Brolly500/PerVolume-macOS/releases/latest)
-page. Under **Assets**, click `PerVolume-1.0-1.zip`.
+page: it always offers the newest version. Under **Assets**, click the file whose name starts
+with `PerVolume` and ends in `.zip` (in the picture it is `PerVolume-1.0-1.zip`).
 
 <img src="images/install/releases.png" alt="The Releases page: under Assets lies PerVolume-1.0-1.zip" width="900">
 
