@@ -37,6 +37,6 @@ you pay once.
 
 ## More
 
-- [How to install and use PerVolume]({{ 'README.html' | relative_url }})
+- [How to install and use PerVolume](https://github.com/Brolly500/PerVolume-macOS#readme)
 - [Privacy Policy]({{ 'privacy-policy.html' | relative_url }})
 - Support: **iagmurov.ln.alex@gmail.com**
