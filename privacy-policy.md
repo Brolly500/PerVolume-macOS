@@ -20,7 +20,7 @@ you hear is recorded, kept or sent.
 | What | Where |
 |---|---|
 | Settings: accent colour, panel background and its opacity, Auto-Pause (on or off, delay, ignored apps, music player), chosen output device | The preferences of the app in macOS |
-| Licence key, the date the trial started, an install identifier | The macOS KeyChain; only PerVolume can read them |
+| Licence key, the date the trial started, an install identifier | A file in your Library folder; any program running under your macOS account can read it |
 
 The install identifier is a code of 32 characters derived from the hardware identifier of
 your Mac, or a random code if the Mac has none. It lets the licence service tell your Mac

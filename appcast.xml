@@ -3,6 +3,19 @@
     <channel>
         <title>PerVolume</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sun, 06 Dec 2026 18:39:12 +0300</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://brolly500.github.io/PerVolume-macOS/release-notes/1.0.2.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Brolly500/PerVolume-macOS/releases/download/v1.0.2/PerVolume-1.0.2-3.zip" length="2108477" type="application/octet-stream" sparkle:edSignature="MkVYUr/AO8pvroJfqkiv8eQz8Yf3KJgafCZGiN5bichU3+k048khfkgyPcFw7SQus1Zx78fQmvNtc43BWnVEDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Brolly500/PerVolume-macOS/releases/download/v1.0.2/PerVolume3-2.delta" sparkle:deltaFrom="2" length="118938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978960" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MU+8H5568ofijN+01GDYNp7ZS2zbgCp7H+ebbSY/F3sbthONynjvlfSAa0hqWO7Wwdd3N3mado72zmd3xtcoAA=="/>
+                <enclosure url="https://github.com/Brolly500/PerVolume-macOS/releases/download/v1.0.2/PerVolume3-1.delta" sparkle:deltaFrom="1" length="141594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978960" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xztGZx6G1aZD99WC4+gmWZSQt2GfEMq2QtjxT79GQw8DoKs096IqWiyHsE2FZU3cudNuCD1qPM+pckcHcTMiCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Sun, 06 Dec 2026 14:54:24 +0300</pubDate>
             <sparkle:version>2</sparkle:version>
