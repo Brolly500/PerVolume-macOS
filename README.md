@@ -92,7 +92,8 @@ running at that moment, the question comes when it starts.
 With **Don't Allow** everything else keeps working; only Auto-Pause stays off. The answer can be
 changed later in **System Settings → Privacy & Security → Automation**.
 
-That is all. Click the PerVolume icon in the menu bar to open the panel.
+That is all: PerVolume has opened its panel. Later, click the PerVolume icon in the menu bar
+to open it again — or open PerVolume from the Applications folder.
 
 ## Using PerVolume
 
