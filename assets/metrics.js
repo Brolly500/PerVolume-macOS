@@ -124,15 +124,20 @@
     });
   }
 
-  // Half of the price section came into view, once.
+  // Half of the price section came into view, once. A scroll check, not IntersectionObserver, so that a jump
+  // past the section (End key, scrollbar) counts as well.
   const price = document.querySelector('#price');
-  if (price && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      if (seen.has('price') || !entries.some((entry) => entry.isIntersecting)) return;
+  if (price) {
+    const reached = () => {
+      if (seen.has('price')) return;
+      const box = price.getBoundingClientRect();
+      const visible = Math.min(box.bottom, innerHeight) - Math.max(box.top, 0);
+      if (visible < box.height / 2 && box.bottom > innerHeight) return;
       seen.add('price');
-      observer.disconnect();
+      window.removeEventListener('scroll', reached);
       send('price_view');
-    }, { threshold: 0.5 });
-    observer.observe(price);
+    };
+    window.addEventListener('scroll', reached, { passive: true });
+    reached();
   }
 })();
