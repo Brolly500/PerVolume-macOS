@@ -1,5 +1,6 @@
 // Google Analytics with a consent choice, and the events marked on the page.
-// Until the visitor chooses, the counter works without cookies; "No, thanks" switches it off.
+// Where the law asks for consent, the counter waits for it; elsewhere it works from the start.
+// "No, thanks" switches it off everywhere.
 (() => {
   const ID = 'GTM-KHBD68WW'; // Google tag ID; its destination, the Analytics stream, is set in the tag settings
   const KEY = 'pv-consent'; // the visitor's choice: 'yes' or 'no'
@@ -23,8 +24,12 @@
 
   window.dataLayer = window.dataLayer || [];
   const gtag = (window.gtag = window.gtag || function () { dataLayer.push(arguments); });
-  // Consent comes first, before the counter loads. Advertising stays off whatever the visitor answers.
-  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  // Where the counter waits for an answer: the European Economic Area, the United Kingdom, Switzerland, Canada, Brazil.
+  const ASK = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH', 'CA', 'BR'];
+  const NO_ADS = { ad_user_data: 'denied', ad_personalization: 'denied' };
+  // Consent comes first, before the counter loads. Advertising stays off everywhere.
+  gtag('consent', 'default', { ...NO_ADS, ad_storage: 'denied', analytics_storage: 'denied', region: ASK });
+  gtag('consent', 'default', { ...NO_ADS, ad_storage: 'granted', analytics_storage: 'granted' });
 
   let choice = read();
   let loaded = false;
