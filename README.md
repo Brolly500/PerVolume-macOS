@@ -132,4 +132,4 @@ A question or a problem? Write to **iagmurov.ln.alex@gmail.com**.
 ## Privacy
 
 PerVolume has no analytics and no tracking. What it stores and what it sends is described in
-the [Privacy Policy](privacy-policy.md).
+the [Privacy Policy](https://brolly500.github.io/PerVolume-macOS/privacy-policy.html).

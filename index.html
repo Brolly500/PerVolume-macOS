@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PerVolume: Per-App Volume Control for Mac</title>
+  <meta name="description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
+  <link rel="canonical" href="https://brolly500.github.io/PerVolume-macOS/">
+  <meta name="theme-color" content="#070b26">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PerVolume">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://brolly500.github.io/PerVolume-macOS/">
+  <meta property="og:title" content="PerVolume: Per-App Volume Control for Mac">
+  <meta property="og:description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
+  <meta property="og:image" content="https://brolly500.github.io/PerVolume-macOS/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The PerVolume icon above its panel: a volume slider, a balance slider and a list of applications, each with its own volume">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PerVolume: Per-App Volume Control for Mac">
+  <meta name="twitter:description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
+  <meta name="twitter:image" content="https://brolly500.github.io/PerVolume-macOS/images/og.png">
+
+  <link rel="icon" href="images/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="images/icon-180.png">
+  <link rel="stylesheet" href="assets/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PerVolume",
+    "description": "PerVolume is a menu bar app for macOS that gives every application its own volume, balance and mute. Turn a game down without touching your music, or silence the browser while a call is on.",
+    "url": "https://brolly500.github.io/PerVolume-macOS/",
+    "downloadUrl": "https://github.com/Brolly500/PerVolume-macOS/releases/latest",
+    "installUrl": "https://github.com/Brolly500/PerVolume-macOS/releases/latest",
+    "operatingSystem": "macOS 14.2 or later",
+    "applicationCategory": "UtilitiesApplication",
+    "featureList": "Per-app volume, balance and mute; system volume and output device in the same panel; Auto-Pause for Music and Spotify; accent colour, panel background and opacity; starts at login; updates itself",
+    "screenshot": "https://brolly500.github.io/PerVolume-macOS/images/panel.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "9.99",
+      "priceCurrency": "USD",
+      "description": "Lifetime licence, one payment. Free to try for 3 days."
+    },
+    "publisher": { "@type": "Organization", "name": "PerVolume" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does macOS say it cannot verify PerVolume?",
+        "acceptedAnswer": { "@type": "Answer", "text": "PerVolume does not come from the App Store and is not notarized by Apple, so macOS shows this message the first time. Click Done, then allow the app under System Settings, Privacy & Security, Security with Open Anyway. The steps above show every window you will see." }
+      },
+      {
+        "@type": "Question",
+        "name": "What permissions does PerVolume ask for?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Two. Record your system audio: PerVolume needs it to change the loudness of what each app plays. It records nothing and never asks for the microphone. And control of Music or Spotify, which Auto-Pause uses. If you decline the second one, everything else keeps working." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Macs and macOS versions does it work on?",
+        "acceptedAnswer": { "@type": "Answer", "text": "macOS 14.2 Sonoma or later. Apple Silicon or Intel Mac: the app is made for both." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does PerVolume remember the volumes I set?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every volume, balance and mute you set is saved on your Mac. It comes back after you quit PerVolume, restart your Mac or close and reopen the app." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the trial work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "PerVolume is free to try for 3 days from its first launch. After that it needs a lifetime licence: you pay once. When the trial is over, the panel shows Purchase, the licence key arrives by e-mail, and you paste it into the panel." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get updates?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The second time PerVolume starts, it asks whether to look for new versions by itself. If you agree, it offers updates to install. To check at any moment, use Settings, About, Check for Updates." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does PerVolume collect any data?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. Details are in the Privacy Policy." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I quit or uninstall PerVolume?",
+        "acceptedAnswer": { "@type": "Answer", "text": "To quit, use Settings, General, Quit PerVolume. To uninstall, quit PerVolume and move it from the Applications folder to the Trash." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="./">
+        <img src="images/icon-64.png" width="26" height="26" alt="">
+        PerVolume
+      </a>
+      <nav class="nav" aria-label="Page">
+        <a href="#what-it-does">What it does</a>
+        <a href="#install">How to install</a>
+        <a href="#price">Price</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small head-cta" href="https://github.com/Brolly500/PerVolume-macOS/releases/latest" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Give every app<br>on your Mac<br>its own volume.</h1>
+          <p class="lead">PerVolume is a menu bar app with volume, balance and mute for each application. Turn a game down without touching your music, or silence the browser while a call is on.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://github.com/Brolly500/PerVolume-macOS/releases/latest" rel="noopener">Download for Mac</a>
+            <a class="quiet-link" href="#install">How to install</a>
+          </div>
+          <p class="hero-note">Free to try for 3 days, then $9.99 once. Needs macOS 14.2 or later.</p>
+        </div>
+
+        <div class="hero-demo">
+          <div class="panel" aria-hidden="true">
+            <div class="panel-head">
+              <span class="panel-title">PerVolume</span>
+              <svg class="gear" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="output">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3.5 9.5h3.2L11 6v12l-4.3-3.5H3.5z" fill="currentColor"/><path d="M14.3 9.2a4 4 0 0 1 0 5.6M17 6.7a7.6 7.6 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+              <span class="output-name">Output: MacBook Pro Speakers</span>
+              <svg class="stepper" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="rgba(255,255,255,.16)"/><path d="M8 10l4-4 4 4M8 14l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="apps-head">
+              <span class="apps-title">Applications</span>
+              <span class="tag"><i class="dot"></i>Per-app</span>
+              <svg class="refresh" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M19.3 12a7.3 7.3 0 1 1-2.2-5.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M19.6 3.4v4.2h-4.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <ul class="apps">
+              <li class="app">
+                <button type="button" class="app-row" tabindex="-1" aria-expanded="false">
+                  <span class="app-icon tile-music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17.2V6.6l9-2v10.4" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="7.8" cy="17.4" r="2.4" fill="#fff"/><circle cx="16.8" cy="15.2" r="2.4" fill="#fff"/></svg></span>
+                  <span class="app-names"><span class="app-name">Music</span><span class="app-state"><i class="dot"></i>Per-app volume</span></span>
+                  <span class="app-pct">70%</span>
+                  <span class="app-vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.2L11 6v12l-4.3-3.5H3.5z" fill="currentColor"/><path d="M14.3 9.2a4 4 0 0 1 0 5.6M17 6.7a7.6 7.6 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+                  <span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+                <div class="app-controls" hidden>
+                  <label class="ctl"><span class="ctl-name">Volume</span><input class="slider vol" type="range" min="0" max="100" value="70" tabindex="-1"></label>
+                  <div class="bal-row"><span class="ctl-name">Balance</span><span class="bal-state">Center</span></div>
+                  <div class="bal"><span>L</span><input class="slider bal" type="range" min="-100" max="100" value="0" tabindex="-1"><span>R</span></div>
+                </div>
+              </li>
+
+              <li class="app is-open">
+                <button type="button" class="app-row" tabindex="-1" aria-expanded="true">
+                  <span class="app-icon tile-chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5h13A2.5 2.5 0 0 1 21 7.5v7a2.5 2.5 0 0 1-2.5 2.5h-8L6 20.5V17h-.5A2.5 2.5 0 0 1 3 14.5v-7A2.5 2.5 0 0 1 5.5 5z" fill="#fff"/><circle cx="8.6" cy="11" r="1.25" fill="#5865f2"/><circle cx="15.4" cy="11" r="1.25" fill="#5865f2"/></svg></span>
+                  <span class="app-names"><span class="app-name">Discord</span><span class="app-state"><i class="dot"></i>Per-app volume</span></span>
+                  <span class="app-pct">35%</span>
+                  <span class="app-vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.2L11 6v12l-4.3-3.5H3.5z" fill="currentColor"/><path d="M14.3 9.2a4 4 0 0 1 0 5.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+                  <span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+                <div class="app-controls">
+                  <label class="ctl"><span class="ctl-name">Volume</span><input class="slider vol" type="range" min="0" max="100" value="35" tabindex="-1"></label>
+                  <div class="bal-row"><span class="ctl-name">Balance</span><span class="bal-state">Center</span></div>
+                  <div class="bal"><span>L</span><input class="slider bal" type="range" min="-100" max="100" value="0" tabindex="-1"><span>R</span></div>
+                </div>
+              </li>
+
+              <li class="app">
+                <button type="button" class="app-row" tabindex="-1" aria-expanded="false">
+                  <span class="app-icon tile-compass"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.4" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M15.8 8.2l-2.3 5.3-5.3 2.3 2.3-5.3z" fill="#fff"/></svg></span>
+                  <span class="app-names"><span class="app-name">Safari</span><span class="app-state"><i class="dot"></i>Per-app volume</span></span>
+                  <span class="app-pct">20%</span>
+                  <span class="app-vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.2L11 6v12l-4.3-3.5H3.5z" fill="currentColor"/><path d="M14.3 9.2a4 4 0 0 1 0 5.6M17 6.7a7.6 7.6 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+                  <span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+                <div class="app-controls" hidden>
+                  <label class="ctl"><span class="ctl-name">Volume</span><input class="slider vol" type="range" min="0" max="100" value="20" tabindex="-1"></label>
+                  <div class="bal-row"><span class="ctl-name">Balance</span><span class="bal-state">Center</span></div>
+                  <div class="bal"><span>L</span><input class="slider bal" type="range" min="-100" max="100" value="0" tabindex="-1"><span>R</span></div>
+                </div>
+              </li>
+
+              <li class="app">
+                <button type="button" class="app-row" tabindex="-1" aria-expanded="false">
+                  <span class="app-icon tile-video"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="12" height="11" rx="2.6" fill="#fff"/><path d="M16 10.6l5-2.6v8l-5-2.6z" fill="#fff"/></svg></span>
+                  <span class="app-names"><span class="app-name">Zoom</span><span class="app-state"><i class="dot"></i>Per-app volume</span></span>
+                  <span class="app-pct">0%</span>
+                  <span class="app-vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h3.2L11 6v12l-4.3-3.5H3.5z" fill="currentColor"/><path d="M14.5 9.5l5 5M19.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+                  <span class="chev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </button>
+                <div class="app-controls" hidden>
+                  <label class="ctl"><span class="ctl-name">Volume</span><input class="slider vol" type="range" min="0" max="100" value="0" tabindex="-1"></label>
+                  <div class="bal-row"><span class="ctl-name">Balance</span><span class="bal-state">Center</span></div>
+                  <div class="bal"><span>L</span><input class="slider bal" type="range" min="-100" max="100" value="0" tabindex="-1"><span>R</span></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <p class="demo-note">The panel itself: drag a slider or open an app.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="what-it-does" aria-labelledby="h-what">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-what">What it does</h2>
+          <p>One panel under the menu bar icon holds all of it.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-copy">
+            <h3>Volume, balance and mute for each app</h3>
+            <p>Every application that plays sound appears in the list with its own slider. Open a row to get its volume and balance sliders and a mute button. System volume and the output device are in the same panel. PerVolume saves every volume, balance and mute you set. They stay saved after you quit PerVolume, restart your Mac or close and reopen the app.</p>
+          </div>
+          <figure class="shot shot-panel">
+            <img src="images/per-app-volume.gif" width="656" height="552" loading="lazy" decoding="async" alt="The PerVolume panel: the volume slider of one application, Discord, goes from 100 % to 10 %">
+          </figure>
+        </div>
+
+        <div class="feature">
+          <div class="feature-copy">
+            <h3>Auto-Pause for Music and Spotify</h3>
+            <p>Your music is paused while another app plays audio, a call, a video or a game, and starts again when the other sound is over. You choose the delay and the apps that do not count.</p>
+          </div>
+          <figure class="shot">
+            <img src="images/web/autopause.png" width="1796" height="1312" loading="lazy" decoding="async" alt="Settings, the Auto-Pause tab: the Auto-Pause switch, the music player, the resume delay and the ignored applications">
+          </figure>
+        </div>
+
+        <div class="feature">
+          <div class="feature-copy">
+            <h3>Looks the way you like it</h3>
+            <p>Accent colour, panel background (the macOS material, dark, light or your own colour) and its opacity.</p>
+          </div>
+          <figure class="shot">
+            <img src="images/web/appearance.png" width="1796" height="1336" loading="lazy" decoding="async" alt="Settings, the Appearance tab: a preview of the panel, the panel background choices and the accent colours">
+          </figure>
+        </div>
+
+        <div class="feature">
+          <div class="feature-copy">
+            <h3>Stays out of the way</h3>
+            <p>PerVolume lives in the menu bar, can start at login and updates itself.</p>
+          </div>
+          <figure class="shot">
+            <img src="images/web/general.png" width="1796" height="1312" loading="lazy" decoding="async" alt="Settings, the General tab">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="install" aria-labelledby="h-install">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-install">How to install</h2>
+          <p>It takes about a minute. Because PerVolume does not come from the App Store, macOS asks you to allow it by hand the first time. These are the windows you will see.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-copy">
+              <h3>Download the zip</h3>
+              <p>Open the latest release on GitHub. Under <strong>Assets</strong>, click the file whose name starts with <code>PerVolume</code> and ends in <code>.zip</code>.</p>
+            </div>
+            <figure class="step-shot">
+              <img class="framed wide" src="images/install/releases.png" width="912" height="188" loading="lazy" decoding="async" alt="The Releases page on GitHub: under Assets lies the PerVolume zip file">
+            </figure>
+          </li>
+
+          <li class="step">
+            <div class="step-copy">
+              <h3>Move PerVolume to Applications and open it once</h3>
+              <p>Open the zip and drag PerVolume into the Applications folder. Double-click it. macOS says it cannot verify PerVolume. Click <strong>Done</strong>, not Move to Bin.</p>
+            </div>
+            <figure class="step-shot">
+              <img class="alert" src="images/install/not-opened.png" width="520" height="464" loading="lazy" decoding="async" alt="The window of macOS: PerVolume Not Opened, because Apple could not verify that PerVolume is free of malware">
+            </figure>
+          </li>
+
+          <li class="step">
+            <div class="step-copy">
+              <h3>Allow it in System Settings</h3>
+              <p>Open <strong>System Settings, Privacy &amp; Security</strong> and scroll down to <strong>Security</strong>. Click <strong>Open Anyway</strong> and confirm with your password if macOS asks. In the window that follows, click <strong>Open Anyway</strong> again. If PerVolume has not opened by itself, double-click it once more. Its icon appears in the menu bar.</p>
+            </div>
+            <figure class="step-shot pair">
+              <img class="framed" src="images/install/security.png" width="950" height="364" loading="lazy" decoding="async" alt="System Settings, the Security section: PerVolume was blocked to protect your Mac, with the button Open Anyway">
+              <img class="alert" src="images/web/open-anyway.png" width="516" height="650" loading="lazy" decoding="async" alt="The window of macOS: Open PerVolume, with the buttons Move to Bin, Open Anyway and Done">
+            </figure>
+          </li>
+
+          <li class="step">
+            <div class="step-copy">
+              <h3>Allow two permissions</h3>
+              <p>macOS asks for two things. <strong>Record your system audio</strong>: PerVolume needs it to change the loudness of what each app plays. It records nothing and never asks for the microphone. And <strong>control of Music or Spotify</strong>, which Auto-Pause uses. With <em>Don't Allow</em> everything else keeps working.</p>
+            </div>
+            <figure class="step-shot pair">
+              <img class="alert" src="images/install/system-audio.png" width="520" height="496" loading="lazy" decoding="async" alt="The window of macOS: PerVolume Would Like Access to Record Your System Audio">
+              <img class="alert" src="images/install/automation.png" width="520" height="564" loading="lazy" decoding="async" alt="The window of macOS: PerVolume wants access to control Music">
+            </figure>
+          </li>
+        </ol>
+
+        <p class="after-steps">All seven steps with every window: <a href="https://github.com/Brolly500/PerVolume-macOS#how-to-install" rel="noopener">How to install PerVolume on GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="price" aria-labelledby="h-price">
+      <div class="wrap narrow center">
+        <h2 id="h-price">Try and buy</h2>
+        <p class="big">Free for 3 days. Then $9.99, once.</p>
+        <p class="about">PerVolume is free to try for 3 days from its first launch. After that it needs a lifetime licence: you pay once, and it is yours. When the trial is over, the panel shows <strong>Purchase</strong>; the licence key arrives by e-mail.</p>
+        <p><a class="btn" href="https://github.com/Brolly500/PerVolume-macOS/releases/latest" rel="noopener">Download for Mac</a></p>
+        <p class="support">A question or a problem? Write to <a href="mailto:iagmurov.ln.alex@gmail.com">iagmurov.ln.alex@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq" aria-labelledby="h-faq">
+      <div class="wrap narrow">
+        <h2 id="h-faq">Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Why does macOS say it cannot verify PerVolume?</summary>
+            <div class="answer"><p>PerVolume does not come from the App Store and is not notarized by Apple, so macOS shows this message the first time. Click <strong>Done</strong>, then allow the app under <strong>System Settings, Privacy &amp; Security, Security</strong> with <strong>Open Anyway</strong>. The steps above show every window you will see.</p></div>
+          </details>
+          <details>
+            <summary>What permissions does PerVolume ask for?</summary>
+            <div class="answer"><p>Two. <strong>Record your system audio</strong>: PerVolume needs it to change the loudness of what each app plays. It records nothing and never asks for the microphone. And <strong>control of Music or Spotify</strong>, which Auto-Pause uses. If you decline the second one, everything else keeps working.</p></div>
+          </details>
+          <details>
+            <summary>Which Macs and macOS versions does it work on?</summary>
+            <div class="answer"><p>macOS 14.2 Sonoma or later. Apple Silicon or Intel Mac: the app is made for both.</p></div>
+          </details>
+          <details>
+            <summary>Does PerVolume remember the volumes I set?</summary>
+            <div class="answer"><p>Yes. Every volume, balance and mute you set is saved on your Mac. It comes back after you quit PerVolume, restart your Mac or close and reopen the app.</p></div>
+          </details>
+          <details>
+            <summary>How does the trial work?</summary>
+            <div class="answer"><p>PerVolume is free to try for 3 days from its first launch. After that it needs a lifetime licence: you pay once. When the trial is over, the panel shows <strong>Purchase</strong>, the licence key arrives by e-mail, and you paste it into the panel.</p></div>
+          </details>
+          <details>
+            <summary>How do I get updates?</summary>
+            <div class="answer"><p>The second time PerVolume starts, it asks whether to look for new versions by itself. If you agree, it offers updates to install. To check at any moment, use <strong>Settings, About, Check for Updates</strong>.</p></div>
+          </details>
+          <details>
+            <summary>Does PerVolume collect any data?</summary>
+            <div class="answer"><p>No analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. Details are in the <a href="privacy-policy.html">Privacy Policy</a>.</p></div>
+          </details>
+          <details>
+            <summary>How do I quit or uninstall PerVolume?</summary>
+            <div class="answer"><p>To quit, use <strong>Settings, General, Quit PerVolume</strong>. To uninstall, quit PerVolume and move it from the Applications folder to the Trash.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <p>© 2026 PerVolume</p>
+      <nav aria-label="Footer">
+        <a href="https://github.com/Brolly500/PerVolume-macOS" rel="noopener">GitHub</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:iagmurov.ln.alex@gmail.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
