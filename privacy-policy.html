@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy of PerVolume</title>
-  <meta name="description" content="What the PerVolume app for macOS keeps on your Mac and what it sends over the internet. No analytics and no tracking.">
+  <meta name="description" content="What the PerVolume app for macOS keeps on your Mac and what it sends over the internet (no analytics and no tracking), and what this website counts.">
   <link rel="canonical" href="https://brolly500.github.io/PerVolume-macOS/privacy-policy.html">
   <meta name="theme-color" content="#070b26">
   <meta name="robots" content="index, follow">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://brolly500.github.io/PerVolume-macOS/privacy-policy.html">
   <meta property="og:title" content="Privacy Policy of PerVolume">
-  <meta property="og:description" content="What the PerVolume app for macOS keeps on your Mac and what it sends over the internet. No analytics and no tracking.">
+  <meta property="og:description" content="What the PerVolume app for macOS keeps on your Mac and what it sends over the internet (no analytics and no tracking), and what this website counts.">
 
   <link rel="icon" href="images/icon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="images/icon-192.png" sizes="192x192" type="image/png">
@@ -44,11 +44,11 @@
   <main id="main">
     <article class="wrap doc">
       <h1>Privacy Policy of PerVolume</h1>
-      <p class="updated">Last updated: 6 December 2026</p>
+      <p class="updated">Last updated: 27 December 2026</p>
 
       <p>This page explains what the PerVolume app for macOS ("PerVolume") keeps on your Mac and what it sends over the internet.</p>
 
-      <p><strong>In short:</strong> PerVolume has no analytics and no tracking. Its settings stay on your Mac. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent.</p>
+      <p><strong>In short:</strong> the PerVolume app has no analytics and no tracking. Its settings stay on your Mac. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. This website is not the app: section 6 tells what it does.</p>
 
       <h2>1. What PerVolume keeps on your Mac</h2>
 
@@ -106,7 +106,17 @@
         <li>Removing the app from the Applications folder deletes the program. To remove the settings and the licence records it keeps on your Mac as well, write to the address below and you will get the steps.</li>
       </ul>
 
-      <h2>6. Changes to this policy and contact</h2>
+      <h2 id="website">6. This website</h2>
+
+      <p>The page you are reading is not the app. It uses <strong>Google Analytics</strong> to count visits and to see what people press here: which pages are opened, where a visit came from, roughly where you are (as exact as a city, worked out from the connection), the browser and system, the size of the window, and presses of <strong>Download</strong> and <strong>How to install</strong>, questions opened and the demo panel.</p>
+
+      <p><strong>Your choice.</strong> Until you answer the cookie note, Google receives only notes without cookies: nothing is stored in your browser and a later visit is not recognised as yours. With <strong>Accept</strong>, Google sets cookies to recognise your browser on later visits, which makes the number of visitors more exact. With <strong>No, thanks</strong>, nothing is kept in your browser, and the pages you open after that do not load the counter at all. Your answer is kept in the storage of your browser for 180 days and can be changed any time with <strong>Cookie settings</strong> in the footer.</p>
+
+      <p>Google Analytics does not store your IP address. No advertising profile is made and no adverts follow you on the basis of a visit. Nothing is passed on to anyone apart from Google, which handles this data under its own <a href="https://policies.google.com/privacy" rel="noopener">Privacy Policy</a>. Google also offers an <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">opt-out add-on</a> for browsers.</p>
+
+      <p>The download itself happens on GitHub, which has its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Privacy Policy</a>.</p>
+
+      <h2>7. Changes to this policy and contact</h2>
 
       <p>If this policy changes, the new version is published on this page with a new date. Questions about privacy: <a href="mailto:iagmurov.ln.alex@gmail.com">iagmurov.ln.alex@gmail.com</a>.</p>
     </article>
@@ -119,8 +129,19 @@
         <a href="https://github.com/Brolly500/PerVolume-macOS" rel="noopener">GitHub</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="mailto:iagmurov.ln.alex@gmail.com">Support</a>
+        <button type="button" class="cookie-link" data-cookies hidden>Cookie settings</button>
       </nav>
     </div>
   </footer>
+
+  <aside class="cookies" aria-label="Cookies" hidden>
+    <p><strong>Cookies.</strong> This page uses Google Analytics to count visits and button presses. <a href="#website">Privacy Policy</a></p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-yes" data-yes>Accept</button>
+      <button type="button" class="cookie-no" data-no>No, thanks</button>
+    </div>
+  </aside>
+
+  <script src="assets/metrics.js" defer></script>
 </body>
 </html>

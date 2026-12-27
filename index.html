@@ -89,7 +89,7 @@
       {
         "@type": "Question",
         "name": "Does PerVolume collect any data?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. Details are in the Privacy Policy." }
+        "acceptedAnswer": { "@type": "Answer", "text": "The app has no analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. This website counts visits with Google Analytics; how to switch it off is in the Privacy Policy." }
       },
       {
         "@type": "Question",
@@ -362,7 +362,7 @@
           </details>
           <details>
             <summary>Does PerVolume collect any data?</summary>
-            <div class="answer"><p>No analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. Details are in the <a href="privacy-policy.html">Privacy Policy</a>.</p></div>
+            <div class="answer"><p>The app has no analytics and no tracking. It uses the internet for two things only: to check your licence and to look for updates. Nothing you hear is recorded, kept or sent. This website counts visits with Google Analytics; how to switch it off is in the <a href="privacy-policy.html">Privacy Policy</a>.</p></div>
           </details>
           <details>
             <summary>How do I quit or uninstall PerVolume?</summary>
@@ -380,10 +380,20 @@
         <a href="https://github.com/Brolly500/PerVolume-macOS" rel="noopener">GitHub</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="mailto:iagmurov.ln.alex@gmail.com">Support</a>
+        <button type="button" class="cookie-link" data-cookies hidden>Cookie settings</button>
       </nav>
     </div>
   </footer>
 
+  <aside class="cookies" aria-label="Cookies" hidden>
+    <p><strong>Cookies.</strong> This page uses Google Analytics to count visits and button presses. <a href="privacy-policy.html#website">Privacy Policy</a></p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-yes" data-yes>Accept</button>
+      <button type="button" class="cookie-no" data-no>No, thanks</button>
+    </div>
+  </aside>
+
   <script src="assets/app.js" defer></script>
+  <script src="assets/metrics.js" defer></script>
 </body>
 </html>
