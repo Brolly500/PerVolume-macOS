@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PerVolume: Per-App Volume Control for Mac</title>
+  <title>Volume Mixer for Mac: Per-App Volume Control | PerVolume</title>
   <meta name="description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
   <link rel="canonical" href="https://brolly500.github.io/PerVolume-macOS/">
   <meta name="theme-color" content="#070b26">
@@ -13,14 +13,14 @@
   <meta property="og:site_name" content="PerVolume">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://brolly500.github.io/PerVolume-macOS/">
-  <meta property="og:title" content="PerVolume: Per-App Volume Control for Mac">
+  <meta property="og:title" content="Volume Mixer for Mac: Per-App Volume Control | PerVolume">
   <meta property="og:description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
   <meta property="og:image" content="https://brolly500.github.io/PerVolume-macOS/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The PerVolume icon above its panel: a volume slider, a balance slider and a list of applications, each with its own volume">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="PerVolume: Per-App Volume Control for Mac">
+  <meta name="twitter:title" content="Volume Mixer for Mac: Per-App Volume Control | PerVolume">
   <meta name="twitter:description" content="PerVolume gives every app on your Mac its own volume, balance and mute, in one menu bar panel. Free to try for 3 days, then $9.99 once.">
   <meta name="twitter:image" content="https://brolly500.github.io/PerVolume-macOS/images/og.png">
 
@@ -34,8 +34,12 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "PerVolume",
-    "description": "PerVolume is a menu bar app for macOS that gives every application its own volume, balance and mute. Turn a game down without touching your music, or silence the browser while a call is on.",
+    "description": "PerVolume is a volume mixer for macOS: a menu bar app that gives every application its own volume, balance and mute. Turn a game down without touching your music, or silence the browser while a call is on.",
     "url": "https://brolly500.github.io/PerVolume-macOS/",
+    "softwareVersion": "1.0.2",
+    "datePublished": "2026-12-06",
+    "releaseNotes": "1.0.2: the licence is kept in a file instead of the Keychain and is no longer lost when PerVolume starts without internet.",
+    "author": { "@type": "Organization", "name": "PerVolume" },
     "downloadUrl": "https://github.com/Brolly500/PerVolume-macOS/releases/latest",
     "installUrl": "https://github.com/Brolly500/PerVolume-macOS/releases/latest",
     "operatingSystem": "macOS 14.2 or later",
@@ -44,11 +48,12 @@
     "screenshot": "https://brolly500.github.io/PerVolume-macOS/images/panel.png",
     "offers": {
       "@type": "Offer",
+      "url": "https://brolly500.github.io/PerVolume-macOS/#price",
       "price": "9.99",
       "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
       "description": "Lifetime licence, one payment. Free to try for 3 days."
-    },
-    "publisher": { "@type": "Organization", "name": "PerVolume" }
+    }
   }
   </script>
   <script type="application/ld+json">
@@ -56,6 +61,11 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I control the volume of one app on a Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "With a volume mixer: a small program that lists every app that plays sound and gives each one its own volume, balance and mute. PerVolume is a volume mixer for Mac that lives in the menu bar. Open its panel, find the app and drag its slider. The other apps keep their volume." }
+      },
       {
         "@type": "Question",
         "name": "Why does macOS say it cannot verify PerVolume?",
@@ -123,8 +133,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">Give every app<br>on your Mac<br>its own volume.</h1>
-          <p class="lead">PerVolume is a menu bar app with volume, balance and mute for each application. Turn a game down without touching your music, or silence the browser while a call is on.</p>
+          <h1 id="hero-title">Give every app <br>on your Mac <br>its own volume.</h1>
+          <p class="lead">PerVolume is a volume mixer for Mac: a menu bar app with volume, balance and mute for each application. Turn a game down without touching your music, or silence the browser while a call is on.</p>
           <div class="hero-actions">
             <a class="btn" href="https://github.com/Brolly500/PerVolume-macOS/releases/latest" rel="noopener">Download for Mac</a>
             <a class="quiet-link" href="#install">How to install</a>
@@ -215,6 +225,13 @@
           </div>
           <p class="demo-note">The panel itself: drag a slider or open an app.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section answer" aria-labelledby="h-answer">
+      <div class="wrap">
+        <h2 id="h-answer">How do I control the volume of one app on a Mac?</h2>
+        <p>With a volume mixer: a small program that lists every app that plays sound and gives each one its own volume, balance and mute. PerVolume is a volume mixer for Mac that lives in the menu bar. Open its panel, find the app and drag its slider. The other apps keep their volume.</p>
       </div>
     </section>
 
@@ -386,7 +403,7 @@
   </footer>
 
   <aside class="cookies" aria-label="Cookies" hidden>
-    <p><strong>Cookies.</strong> This page uses Google Analytics to count visits and button presses. In Europe it starts after you press Accept; in other countries it starts at once. <a href="privacy-policy.html#website">Privacy Policy</a></p>
+    <p><strong>Cookies.</strong> This page uses Google Analytics to count visits and button presses. In the European Economic Area, the United Kingdom, Switzerland, Canada and Brazil it starts after you press Accept; in other countries it starts at once. <a href="privacy-policy.html#website">Privacy Policy</a></p>
     <div class="cookie-actions">
       <button type="button" class="cookie-yes" data-yes>Accept</button>
       <button type="button" class="cookie-no" data-no>No, thanks</button>
