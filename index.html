@@ -68,6 +68,16 @@
       },
       {
         "@type": "Question",
+        "name": "Is there a volume mixer on Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Not in macOS itself: the system has one volume for every app. To get individual app volume, a volume per app, you need a third-party volume mixer such as PerVolume. It adds a panel under the menu bar icon with a volume, balance and mute for each application." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I mute one app on a Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Open PerVolume and click the mute button in the row of that app. Only this app goes silent; your music and calls keep playing. The mute state is saved like every volume you set, so the app stays silent after a restart. To do the same without an app, you would have to turn the whole Mac down." }
+      },
+      {
+        "@type": "Question",
         "name": "Why does macOS say it cannot verify PerVolume?",
         "acceptedAnswer": { "@type": "Answer", "text": "PerVolume does not come from the App Store and is not notarized by Apple, so macOS shows this message the first time. Click Done, then allow the app under System Settings, Privacy & Security, Security with Open Anyway. The steps above show every window you will see." }
       },
@@ -284,6 +294,110 @@
       </div>
     </section>
 
+    <section class="section compare-sec" id="compare" aria-labelledby="h-compare">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-compare">PerVolume and other volume mixers for Mac</h2>
+          <p>There is no single best volume mixer for Mac: it depends on what you need. macOS itself has none, so a few apps fill the gap. If you are looking for an alternative to SoundSource, eqMac, Background Music or FineTune, this is where PerVolume stands.</p>
+        </div>
+
+        <div class="compare-scroll" tabindex="0" role="region" aria-label="Comparison of volume mixers for Mac">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th scope="col"> </th>
+                <th scope="col" class="pv">PerVolume</th>
+                <th scope="col">SoundSource</th>
+                <th scope="col">eqMac</th>
+                <th scope="col">Background Music</th>
+                <th scope="col">FineTune</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Price</th>
+                <td class="pv">$9.99 once. Free to try for 3 days.</td>
+                <td>$49 once</td>
+                <td>Basic is free. Pro costs $30 a year or $40 once.</td>
+                <td>Free, open source</td>
+                <td>Free, open source</td>
+              </tr>
+              <tr>
+                <th scope="row">Volume for each app</th>
+                <td class="pv">Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Left and right balance for each app</th>
+                <td class="pv">Yes</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Mute for each app</th>
+                <td class="pv">Yes</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Equalizer and effects</th>
+                <td class="pv">—</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>—</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Each app to its own output device</th>
+                <td class="pv">—</td>
+                <td>Yes</td>
+                <td>—</td>
+                <td>—</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Louder than 100 %</th>
+                <td class="pv">—</td>
+                <td>—</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Pauses your music while another app plays</th>
+                <td class="pv">Yes, Music and Spotify</td>
+                <td>—</td>
+                <td>—</td>
+                <td>Yes</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Needs macOS</th>
+                <td class="pv">14.2 or later</td>
+                <td>15 or later</td>
+                <td>10.13 or later</td>
+                <td>10.13 or later</td>
+                <td>15 or later</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">“—” means the app does not have it or does not list it on its own page. The facts about the other apps were taken from their pages in December 2026.</p>
+
+        <div class="compare-verdict">
+          <p><strong>Which one is for you?</strong> Take SoundSource if you need audio effects or want to send each app to its own device. Take eqMac if an equalizer comes first. FineTune and Background Music are free and open source, and FineTune does a lot for a free app.</p>
+          <p>PerVolume is the small one: volume, balance and mute for each app, system volume and the output device in the same panel, and Auto-Pause for Music and Spotify. Nothing to route or to tune. It runs from macOS 14.2, comes as a signed build with built-in updates, and costs $9.99 once. <a href="https://github.com/Brolly500/PerVolume-macOS/releases/latest" rel="noopener">Download it and try it free for 3 days.</a></p>
+        </div>
+      </div>
+    </section>
+
     <section class="section alt" id="install" aria-labelledby="h-install">
       <div class="wrap">
         <div class="section-head">
@@ -353,6 +467,14 @@
       <div class="wrap narrow">
         <h2 id="h-faq">Common questions</h2>
         <div class="faq">
+          <details>
+            <summary>Is there a volume mixer on Mac?</summary>
+            <div class="answer"><p>Not in macOS itself: the system has one volume for every app. To get individual app volume, a volume per app, you need a third-party volume mixer such as PerVolume. It adds a panel under the menu bar icon with a volume, balance and mute for each application.</p></div>
+          </details>
+          <details>
+            <summary>How do I mute one app on a Mac?</summary>
+            <div class="answer"><p>Open PerVolume and click the mute button in the row of that app. Only this app goes silent; your music and calls keep playing. The mute state is saved like every volume you set, so the app stays silent after a restart. To do the same without an app, you would have to turn the whole Mac down.</p></div>
+          </details>
           <details>
             <summary>Why does macOS say it cannot verify PerVolume?</summary>
             <div class="answer"><p>PerVolume does not come from the App Store and is not notarized by Apple, so macOS shows this message the first time. Click <strong>Done</strong>, then allow the app under <strong>System Settings, Privacy &amp; Security, Security</strong> with <strong>Open Anyway</strong>. The steps above show every window you will see.</p></div>

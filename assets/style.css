@@ -751,6 +751,96 @@ code {
   color: var(--ink-2);
 }
 
+/* Comparison with other volume mixers: same background as "What it does", a hairline between */
+.compare-sec {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(48px, 7vw, 96px);
+}
+
+.compare-scroll {
+  margin-top: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.compare {
+  width: 100%;
+  min-width: 860px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.compare th,
+.compare td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.compare thead th {
+  padding-top: 14px;
+  border-bottom: 2px solid var(--ink);
+  font-weight: 600;
+}
+
+.compare thead th:first-child {
+  width: 176px;
+}
+
+.compare tbody th {
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.compare .pv {
+  background: var(--paper-2);
+}
+
+.compare tbody tr:last-child th,
+.compare tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare-note {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.compare-verdict {
+  max-width: 760px;
+  margin-top: 32px;
+}
+
+.compare-verdict p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.compare-verdict p + p {
+  margin-top: 14px;
+}
+
+.compare-verdict strong {
+  color: var(--ink);
+}
+
+.compare-verdict a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+}
+
+.compare-verdict a:hover {
+  text-decoration-color: currentColor;
+}
+
 .section.alt {
   background: var(--paper-2);
 }
